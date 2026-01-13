@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3ef;
+    color: #333;
+    padding-bottom: 70px;
+}
+
+/* TOPO */
+header {
+    text-align: center;
+    padding: 30px;
+    background: #e6e2da;
+}
+
+header h1 {
+    font-size: 48px;
+    animation: brilho 3s infinite alternate, mover 2s infinite;
+}
+
+@keyframes brilho {
+    0% { color: #6b5e4b; }
+    50% { color: #a08c6a; }
+    100% { color: #4a3f2e; }
+}
+
+@keyframes mover {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(5px); }
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #d8d2c4;
+    padding: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4a3f2e;
+    font-size: 18px;
+    transition: all 0.3s;
+}
+
+nav a:hover {
+    color: #000;
+    font-size: 22px;
+}
+
+/* CONTEÚDO */
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+/* GALERIAS */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    width: 180px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+}
+
+button {
+    background: #6b5e4b;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4a3f2e;
+}
+
+/* RODAPÉ */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #d8d2c4;
+    text-align: center;
+    padding: 10px;
+    font-family: "Monotype Corsiva", cursive;
+    font-style: italic;
+}

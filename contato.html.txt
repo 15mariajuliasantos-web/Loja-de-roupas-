@@ -1,0 +1,13 @@
+<h2>Contato</h2>
+<p>📍 Rua das Flores, 123 – Centro</p>
+<p>📞 (11) 91234-5678</p>
+<p>🕒 Seg a Sex: 9h às 18h</p>
+<p>📸 Instagram: @jardimdasvestes</p>
+<p>🎵 TikTok: @jardimdasvestes</p>
+
+<form>
+    <input type="text" placeholder="Nome"><br><br>
+    <input type="email" placeholder="Email"><br><br>
+    <textarea placeholder="Mensagem"></textarea><br><br>
+    <button>Enviar</button>
+</form>

@@ -1,0 +1,8 @@
+<div class="galeria">
+    <div class="card"><img src="imagens/1.jpg"><p>Vestido Floral</p><p>R$129</p><button>Comprar agora</button></div>
+    <div class="card"><img src="imagens/2.jpg"><p>Blusa Neutra</p><p>R$79</p><button>Comprar agora</button></div>
+    <div class="card"><img src="imagens/3.jpg"><p>Calça Elegante</p><p>R$159</p><button>Comprar agora</button></div>
+    <div class="card"><img src="imagens/4.jpg"><p>Saia Clássica</p><p>R$99</p><button>Comprar agora</button></div>
+    <div class="card"><img src="imagens/5.jpg"><p>Camisa Chic</p><p>R$119</p><button>Comprar agora</button></div>
+    <div class="card"><img src="imagens/6.jpg"><p>Casaco</p><p>R$189</p><button>Comprar agora</button></div>
+</div>

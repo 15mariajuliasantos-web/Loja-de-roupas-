@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jardim das Vestes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Jardim das Vestes</h1>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+    <a href="historia.html">História</a>
+    <a href="galeria1.html">Coleção</a>
+    <a href="galeria2.html">Galeria</a>
+    <a href="promocoes.html">Promoções</a>
+    <a href="tamanhos.html">Tamanhos</a>
+    <a href="avaliacoes.html">Avaliações</a>
+    <a href="contato.html">Contato</a>
+</nav>
+
+<main style="display:flex; align-items:center; justify-content:space-around;">
+    <div>
+        <h2>Bem-vindo ao Jardim das Vestes</h2>
+        <p>Onde cada roupa floresce elegância, conforto e autenticidade.</p>
+    </div>
+    <img src="imagens/loja.jpg" width="300">
+</main>
+
+<footer>
+    Elegância que transcende tendências
+</footer>
+
+</body>
+</html>

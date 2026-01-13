@@ -1,0 +1,10 @@
+<main style="font-family: 'Poster', fantasy;">
+<p>
+Quando criança, ela era sempre motivo de risadas.
+Usava a mesma roupa todos os dias, não por escolha,
+mas por falta de opções. Ainda assim, sonhava.
+Na juventude, seu amor pela moda cresceu.
+Hoje, ela realiza seu sonho: além de ter muitas roupas,
+é dona da loja Jardim das Vestes, provando que sonhos florescem.
+</p>
+</main>
